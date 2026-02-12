@@ -1,0 +1,26 @@
+# Virtual env and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Env and secrets (use --env-file or docker-compose env_file instead)
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Repo root files not needed in build
+assessment.txt
+*.mhtml
+pytest/

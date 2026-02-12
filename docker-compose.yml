@@ -1,0 +1,9 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - Project/.env
+    # Override CMD for custom scenarios, e.g.:
+    # command: python main.py --scenario moderate --log-level INFO
