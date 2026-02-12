@@ -1,0 +1,14 @@
+
+# LangGraph and LangChain
+langgraph
+langchain-core
+
+# Google Gemini AI (optional - for enhanced AI analysis)
+google-generativeai==0.7.2
+
+# Configuration
+python-dotenv
+
+# Testing (optional)
+pytest
+pytest-cov
